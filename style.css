@@ -1,0 +1,522 @@
+
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: 'Noto Sans Devanagari', sans-serif;
+}
+
+/* NAVBAR */
+
+nav{
+background:#8e44ad;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+nav h2{
+font-size:22px;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-size:16px;
+}
+
+nav ul li a:hover{
+color:#ffd6ff;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+
+background:
+linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+url("https://cdn.pixabay.com/photo/2022/03/03/02/07/international-womens-day-7044415_1280.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+padding:0 20px;
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+line-height:1.8;
+max-width:800px;
+}
+
+/* ABOUT */
+
+.about{
+padding:60px 10%;
+text-align:center;
+background:#faf5ff;
+}
+
+.about h2{
+font-size:32px;
+color:#8e44ad;
+margin-bottom:20px;
+}
+
+.about p{
+font-size:18px;
+line-height:1.8;
+}
+.timeline {
+  padding: 50px 20px;
+  background: #f8f0f8;
+}
+
+.timeline h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #6a1b9a;
+}
+
+.timeline-container {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+
+.timeline-card {
+  padding: 20px;
+  position: relative;
+  width: 50%;
+}
+
+.timeline-card.left {
+  left: 0;
+}
+
+.timeline-card.right {
+  left: 50%;
+}
+
+.timeline-card .content {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.timeline-card.left .content::after {
+  content: '';
+  position: absolute;
+  top: 20px;
+  right: -15px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent transparent transparent #fff;
+}
+
+.timeline-card.right .content::after {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: -15px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent #fff transparent transparent;
+}
+
+/* EMPOWERMENT */
+
+.empowerment{
+padding:60px 10%;
+background:#f5f3ff;
+text-align:center;
+}
+
+.empowerment h2{
+color:#8e44ad;
+margin-bottom:20px;
+}
+
+.empowerment p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:20px;
+}
+
+/* QUOTES */
+
+.quotes{
+padding:60px 10%;
+text-align:center;
+}
+
+.quote{
+font-size:22px;
+font-style:italic;
+margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+background:#8e44ad;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+
+
+/* business page */
+/* HERO BANNER */
+
+.business-hero{
+height:70vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR9DQTgMvSOfxU0YnwkXrosFG9ixRqllNQOQ&s");
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.business-hero-content h1{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.business-hero-content p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+line-height:1.7;
+}
+
+
+/* INTRO */
+
+.business-intro{
+padding:60px 10%;
+text-align:center;
+}
+
+.business-intro h2{
+font-size:35px;
+margin-bottom:20px;
+color:#8e44ad;
+}
+
+.business-intro p{
+font-size:18px;
+line-height:1.8;
+}
+
+
+/* BUSINESS WOMEN SECTION */
+
+.business-women-section{
+padding:60px 10%;
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+
+.business-women-card{
+background:#fff;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+
+overflow:hidden;
+text-align:center;
+
+transition:0.3s;
+}
+
+.business-women-card:hover{
+transform:translateY(-10px);
+}
+
+
+.business-women-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.business-women-card h3{
+margin:15px 0;
+color:#8e44ad;
+}
+
+.business-women-card p{
+padding:0 15px 20px;
+font-size:15px;
+line-height:1.7;
+}
+
+
+/* MOTIVATION */
+
+.business-motivation{
+padding:60px 10%;
+background:#fff0f5;
+text-align:center;
+}
+
+.business-motivation h2{
+font-size:35px;
+margin-bottom:20px;
+color:#8e44ad;
+}
+
+.business-motivation p{
+font-size:18px;
+line-height:1.8;
+max-width:800px;
+margin:auto;
+margin-bottom:15px;
+}
+
+/* sports page */
+/* ===============================
+   SPORTS PAGE
+================================ */
+
+/* HEADER */
+.sports-header{
+padding:120px 10%;
+text-align:center;
+color:white;
+
+background:
+linear-gradient(rgba(142,68,173,0.7), rgba(255,105,180,0.7)),
+url("https://png.pngtree.com/thumb_back/fw800/background/20251104/pngtree-professional-female-tennis-player-hitting-a-forehand-shot-on-clay-court-image_20242356.webp");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+/* banner height increase */
+min-height:500px;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+/* SPORTS SECTION */
+
+.sports-section{
+padding:60px 8%;
+}
+
+
+/* GRID */
+
+.sports-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+
+/* CARD */
+
+.sports-card{
+background:white;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+overflow:hidden;
+transition:0.3s;
+}
+
+.sports-card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+/* IMAGE */
+
+.sports-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+
+/* CARD BODY */
+
+.sports-body{
+padding:20px;
+}
+
+.sports-body h3{
+color:#8e44ad;
+margin-bottom:10px;
+}
+
+.sports-body p{
+font-size:15px;
+line-height:1.6;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.sports-grid{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+.sports-grid{
+grid-template-columns:1fr;
+}
+
+}
+/* ==============================
+INSPIRATIONAL PAGE
+================================ */
+
+.inspire-hero{
+height:70vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("https://t3.ftcdn.net/jpg/04/92/37/92/360_F_492379275_3zmQ4cx3mEKEg8rfGSfs909dwKkHO2Rv.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.inspire-hero-content h1{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.inspire-hero-content p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+line-height:1.7;
+}
+
+/* INTRO */
+
+.inspire-intro{
+padding:60px 10%;
+text-align:center;
+}
+
+.inspire-intro h2{
+font-size:35px;
+color:#8e44ad;
+margin-bottom:20px;
+}
+
+/* GRID */
+
+.inspire-section{
+padding:60px 8%;
+}
+
+.inspire-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+/* CARD */
+
+.inspire-card{
+background:white;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+overflow:hidden;
+text-align:center;
+transition:0.3s;
+}
+
+.inspire-card:hover{
+transform:translateY(-10px);
+}
+
+.inspire-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.inspire-card h3{
+margin:15px 0;
+color:#8e44ad;
+}
+
+.inspire-card p{
+padding:0 15px 20px;
+font-size:15px;
+line-height:1.6;
+}
+
+/* QUOTES */
+
+.inspire-quotes{
+padding:60px 10%;
+text-align:center;
+background:#faf5ff;
+}
+
+.inspire-quotes h2{
+color:#8e44ad;
+margin-bottom:20px;
+}
+
+.inspire-quotes p{
+font-size:20px;
+font-style:italic;
+margin-bottom:10px;
+}
+/* HERO */
+
